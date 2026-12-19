@@ -8,7 +8,7 @@
       "copyright": "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.",
       "notaLegal": "https://www.aemet.es/es/nota_legal"
     },
-    "elaborado": "2026-12-19T19:23:09",
+    "elaborado": "2026-12-19T20:53:08",
     "nombre": "Murcia",
     "provincia": "Murcia",
     "prediccion": {
@@ -16,86 +16,32 @@
         {
           "estadoCielo": [
             {
-              "value": "17",
-              "periodo": "13",
-              "descripcion": "Nubes altas"
-            },
-            {
-              "value": "17",
-              "periodo": "14",
-              "descripcion": "Nubes altas"
-            },
-            {
-              "value": "15",
-              "periodo": "15",
-              "descripcion": "Muy nuboso"
-            },
-            {
-              "value": "17",
-              "periodo": "16",
-              "descripcion": "Nubes altas"
-            },
-            {
-              "value": "16",
-              "periodo": "17",
-              "descripcion": "Cubierto"
-            },
-            {
-              "value": "17n",
-              "periodo": "18",
-              "descripcion": "Nubes altas"
-            },
-            {
               "value": "17n",
               "periodo": "19",
               "descripcion": "Nubes altas"
             },
             {
-              "value": "17n",
+              "value": "12n",
               "periodo": "20",
-              "descripcion": "Nubes altas"
+              "descripcion": "Poco nuboso"
             },
             {
-              "value": "15n",
+              "value": "46n",
               "periodo": "21",
-              "descripcion": "Muy nuboso"
+              "descripcion": "Cubierto con lluvia escasa"
             },
             {
-              "value": "12n",
+              "value": "16n",
               "periodo": "22",
-              "descripcion": "Poco nuboso"
+              "descripcion": "Cubierto"
             },
             {
-              "value": "12n",
+              "value": "11n",
               "periodo": "23",
-              "descripcion": "Poco nuboso"
+              "descripcion": "Despejado"
             }
           ],
           "precipitacion": [
-            {
-              "value": "0",
-              "periodo": "13"
-            },
-            {
-              "value": "0",
-              "periodo": "14"
-            },
-            {
-              "value": "0",
-              "periodo": "15"
-            },
-            {
-              "value": "0",
-              "periodo": "16"
-            },
-            {
-              "value": "0",
-              "periodo": "17"
-            },
-            {
-              "value": "0",
-              "periodo": "18"
-            },
             {
               "value": "0",
               "periodo": "19"
@@ -105,7 +51,7 @@
               "periodo": "20"
             },
             {
-              "value": "Ip",
+              "value": "0.1",
               "periodo": "21"
             },
             {
@@ -119,49 +65,17 @@
           ],
           "probPrecipitacion": [
             {
-              "value": "0",
-              "periodo": "1319"
-            },
-            {
-              "value": "35",
+              "value": "50",
               "periodo": "1901"
             }
           ],
           "probTormenta": [
             {
-              "value": "0",
-              "periodo": "1319"
-            },
-            {
-              "value": "35",
+              "value": "50",
               "periodo": "1901"
             }
           ],
           "nieve": [
-            {
-              "value": "0",
-              "periodo": "13"
-            },
-            {
-              "value": "0",
-              "periodo": "14"
-            },
-            {
-              "value": "0",
-              "periodo": "15"
-            },
-            {
-              "value": "0",
-              "periodo": "16"
-            },
-            {
-              "value": "0",
-              "periodo": "17"
-            },
-            {
-              "value": "0",
-              "periodo": "18"
-            },
             {
               "value": "0",
               "periodo": "19"
@@ -186,38 +100,10 @@
           "probNieve": [
             {
               "value": "0",
-              "periodo": "1319"
-            },
-            {
-              "value": "0",
               "periodo": "1901"
             }
           ],
           "temperatura": [
-            {
-              "value": "21",
-              "periodo": "14"
-            },
-            {
-              "value": "22",
-              "periodo": "15"
-            },
-            {
-              "value": "23",
-              "periodo": "16"
-            },
-            {
-              "value": "21",
-              "periodo": "17"
-            },
-            {
-              "value": "20",
-              "periodo": "18"
-            },
-            {
-              "value": "18",
-              "periodo": "19"
-            },
             {
               "value": "19",
               "periodo": "20"
@@ -237,30 +123,6 @@
           ],
           "sensTermica": [
             {
-              "value": "21",
-              "periodo": "14"
-            },
-            {
-              "value": "22",
-              "periodo": "15"
-            },
-            {
-              "value": "23",
-              "periodo": "16"
-            },
-            {
-              "value": "21",
-              "periodo": "17"
-            },
-            {
-              "value": "20",
-              "periodo": "18"
-            },
-            {
-              "value": "18",
-              "periodo": "19"
-            },
-            {
               "value": "19",
               "periodo": "20"
             },
@@ -279,107 +141,29 @@
           ],
           "humedadRelativa": [
             {
-              "value": "51",
-              "periodo": "14"
-            },
-            {
               "value": "49",
-              "periodo": "15"
-            },
-            {
-              "value": "47",
-              "periodo": "16"
-            },
-            {
-              "value": "46",
-              "periodo": "17"
-            },
-            {
-              "value": "50",
-              "periodo": "18"
-            },
-            {
-              "value": "50",
-              "periodo": "19"
-            },
-            {
-              "value": "51",
               "periodo": "20"
             },
             {
-              "value": "59",
+              "value": "54",
               "periodo": "21"
             },
             {
-              "value": "72",
+              "value": "70",
               "periodo": "22"
             },
             {
-              "value": "75",
+              "value": "73",
               "periodo": "23"
             }
           ],
           "viento": [
             {
               "direccion": [
-                "SO"
-              ],
-              "velocidad": [
-                "34"
-              ],
-              "periodo": "14"
-            },
-            {
-              "direccion": [
-                "SO"
-              ],
-              "velocidad": [
-                "28"
-              ],
-              "periodo": "15"
-            },
-            {
-              "direccion": [
                 "O"
               ],
               "velocidad": [
-                "30"
-              ],
-              "periodo": "16"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "27"
-              ],
-              "periodo": "17"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "19"
-              ],
-              "periodo": "18"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "31"
-              ],
-              "periodo": "19"
-            },
-            {
-              "direccion": [
-                "SO"
-              ],
-              "velocidad": [
-                "25"
+                "23"
               ],
               "periodo": "20"
             },
@@ -388,161 +172,59 @@
                 "SO"
               ],
               "velocidad": [
-                "13"
+                "22"
               ],
               "periodo": "21"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "30"
-              ],
-              "periodo": "22"
             },
             {
               "direccion": [
                 "NO"
               ],
               "velocidad": [
-                "15"
+                "19"
+              ],
+              "periodo": "22"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "10"
               ],
               "periodo": "23"
             }
           ],
           "rachaMax": [
             {
-              "value": "54",
-              "periodo": "14"
-            },
-            {
-              "value": "50",
-              "periodo": "15"
-            },
-            {
-              "value": "49",
-              "periodo": "16"
-            },
-            {
-              "value": "42",
-              "periodo": "17"
-            },
-            {
-              "value": "48",
-              "periodo": "18"
-            },
-            {
-              "value": "50",
-              "periodo": "19"
-            },
-            {
-              "value": "39",
+              "value": "36",
               "periodo": "20"
             },
             {
-              "value": "59",
+              "value": "47",
               "periodo": "21"
             },
             {
-              "value": "43",
+              "value": "29",
               "periodo": "22"
             },
             {
-              "value": "24",
+              "value": "23",
               "periodo": "23"
             }
           ],
           "vientoAndRachaMax": [
             {
               "direccion": [
-                "SO"
-              ],
-              "velocidad": [
-                "34"
-              ],
-              "periodo": "14"
-            },
-            {
-              "value": "54",
-              "periodo": "14"
-            },
-            {
-              "direccion": [
-                "SO"
-              ],
-              "velocidad": [
-                "28"
-              ],
-              "periodo": "15"
-            },
-            {
-              "value": "50",
-              "periodo": "15"
-            },
-            {
-              "direccion": [
                 "O"
               ],
               "velocidad": [
-                "30"
-              ],
-              "periodo": "16"
-            },
-            {
-              "value": "49",
-              "periodo": "16"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "27"
-              ],
-              "periodo": "17"
-            },
-            {
-              "value": "42",
-              "periodo": "17"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "19"
-              ],
-              "periodo": "18"
-            },
-            {
-              "value": "48",
-              "periodo": "18"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "31"
-              ],
-              "periodo": "19"
-            },
-            {
-              "value": "50",
-              "periodo": "19"
-            },
-            {
-              "direccion": [
-                "SO"
-              ],
-              "velocidad": [
-                "25"
+                "23"
               ],
               "periodo": "20"
             },
             {
-              "value": "39",
+              "value": "36",
               "periodo": "20"
             },
             {
@@ -550,38 +232,38 @@
                 "SO"
               ],
               "velocidad": [
-                "13"
+                "22"
               ],
               "periodo": "21"
             },
             {
-              "value": "59",
+              "value": "47",
               "periodo": "21"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "30"
-              ],
-              "periodo": "22"
-            },
-            {
-              "value": "43",
-              "periodo": "22"
             },
             {
               "direccion": [
                 "NO"
               ],
               "velocidad": [
-                "15"
+                "19"
+              ],
+              "periodo": "22"
+            },
+            {
+              "value": "29",
+              "periodo": "22"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "10"
               ],
               "periodo": "23"
             },
             {
-              "value": "24",
+              "value": "23",
               "periodo": "23"
             }
           ],
@@ -627,9 +309,9 @@
               "descripcion": "Despejado"
             },
             {
-              "value": "11n",
+              "value": "12n",
               "periodo": "07",
-              "descripcion": "Despejado"
+              "descripcion": "Poco nuboso"
             },
             {
               "value": "12n",
@@ -652,19 +334,19 @@
               "descripcion": "Nubes altas"
             },
             {
-              "value": "17",
+              "value": "12",
               "periodo": "12",
-              "descripcion": "Nubes altas"
+              "descripcion": "Poco nuboso"
             },
             {
-              "value": "17",
+              "value": "11",
               "periodo": "13",
-              "descripcion": "Nubes altas"
+              "descripcion": "Despejado"
             },
             {
-              "value": "17",
+              "value": "11",
               "periodo": "14",
-              "descripcion": "Nubes altas"
+              "descripcion": "Despejado"
             },
             {
               "value": "11",
@@ -702,14 +384,14 @@
               "descripcion": "Despejado"
             },
             {
-              "value": "12n",
+              "value": "11n",
               "periodo": "22",
-              "descripcion": "Poco nuboso"
+              "descripcion": "Despejado"
             },
             {
-              "value": "12n",
+              "value": "11n",
               "periodo": "23",
-              "descripcion": "Poco nuboso"
+              "descripcion": "Despejado"
             }
           ],
           "precipitacion": [
@@ -1090,15 +772,15 @@
               "periodo": "06"
             },
             {
-              "value": "8",
+              "value": "7",
               "periodo": "07"
             },
             {
-              "value": "8",
+              "value": "6",
               "periodo": "08"
             },
             {
-              "value": "9",
+              "value": "8",
               "periodo": "09"
             },
             {
@@ -1160,79 +842,79 @@
           ],
           "humedadRelativa": [
             {
-              "value": "71",
+              "value": "59",
               "periodo": "00"
             },
             {
-              "value": "62",
+              "value": "63",
               "periodo": "01"
             },
             {
-              "value": "60",
+              "value": "62",
               "periodo": "02"
             },
             {
-              "value": "60",
+              "value": "64",
               "periodo": "03"
             },
             {
-              "value": "58",
+              "value": "60",
               "periodo": "04"
             },
             {
-              "value": "58",
+              "value": "55",
               "periodo": "05"
             },
             {
-              "value": "57",
+              "value": "56",
               "periodo": "06"
             },
             {
-              "value": "59",
+              "value": "58",
               "periodo": "07"
             },
             {
-              "value": "64",
+              "value": "60",
               "periodo": "08"
             },
             {
-              "value": "55",
+              "value": "57",
               "periodo": "09"
             },
             {
-              "value": "50",
+              "value": "55",
               "periodo": "10"
             },
             {
-              "value": "49",
+              "value": "52",
               "periodo": "11"
             },
             {
-              "value": "46",
+              "value": "47",
               "periodo": "12"
             },
             {
-              "value": "41",
+              "value": "39",
               "periodo": "13"
             },
             {
-              "value": "39",
+              "value": "38",
               "periodo": "14"
             },
             {
-              "value": "38",
+              "value": "37",
               "periodo": "15"
             },
             {
-              "value": "39",
+              "value": "38",
               "periodo": "16"
             },
             {
-              "value": "42",
+              "value": "41",
               "periodo": "17"
             },
             {
-              "value": "44",
+              "value": "43",
               "periodo": "18"
             },
             {
@@ -1240,19 +922,19 @@
               "periodo": "19"
             },
             {
-              "value": "48",
+              "value": "49",
               "periodo": "20"
             },
             {
-              "value": "49",
+              "value": "50",
               "periodo": "21"
             },
             {
-              "value": "49",
+              "value": "52",
               "periodo": "22"
             },
             {
-              "value": "52",
+              "value": "53",
               "periodo": "23"
             }
           ],
@@ -1262,7 +944,7 @@
                 "NO"
               ],
               "velocidad": [
-                "13"
+                "14"
               ],
               "periodo": "00"
             },
@@ -1271,16 +953,16 @@
                 "NO"
               ],
               "velocidad": [
-                "15"
+                "14"
               ],
               "periodo": "01"
             },
             {
               "direccion": [
-                "O"
+                "NO"
               ],
               "velocidad": [
-                "12"
+                "20"
               ],
               "periodo": "02"
             },
@@ -1289,7 +971,7 @@
                 "O"
               ],
               "velocidad": [
-                "14"
+                "11"
               ],
               "periodo": "03"
             },
@@ -1298,16 +980,16 @@
                 "S"
               ],
               "velocidad": [
-                "11"
+                "5"
               ],
               "periodo": "04"
             },
             {
               "direccion": [
-                "S"
+                "SO"
               ],
               "velocidad": [
-                "9"
+                "8"
               ],
               "periodo": "05"
             },
@@ -1325,16 +1007,16 @@
                 "SO"
               ],
               "velocidad": [
-                "9"
+                "10"
               ],
               "periodo": "07"
             },
             {
               "direccion": [
-                "S"
+                "SO"
               ],
               "velocidad": [
-                "6"
+                "9"
               ],
               "periodo": "08"
             },
@@ -1343,16 +1025,16 @@
                 "SO"
               ],
               "velocidad": [
-                "5"
+                "8"
               ],
               "periodo": "09"
             },
             {
               "direccion": [
-                "SO"
+                "O"
               ],
               "velocidad": [
-                "9"
+                "10"
               ],
               "periodo": "10"
             },
@@ -1361,7 +1043,7 @@
                 "O"
               ],
               "velocidad": [
-                "14"
+                "15"
               ],
               "periodo": "11"
             },
@@ -1370,7 +1052,7 @@
                 "O"
               ],
               "velocidad": [
-                "28"
+                "26"
               ],
               "periodo": "12"
             },
@@ -1388,27 +1070,9 @@
                 "NO"
               ],
               "velocidad": [
-                "31"
-              ],
-              "periodo": "14"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "31"
-              ],
-              "periodo": "15"
-            },
-            {
-              "direccion": [
-                "NO"
-              ],
-              "velocidad": [
                 "30"
               ],
-              "periodo": "16"
+              "periodo": "14"
             },
             {
               "direccion": [
@@ -1417,34 +1081,34 @@
               "velocidad": [
                 "33"
               ],
+              "periodo": "15"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "34"
+              ],
+              "periodo": "16"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "32"
+              ],
               "periodo": "17"
             },
             {
               "direccion": [
-                "O"
+                "NO"
               ],
               "velocidad": [
-                "30"
+                "29"
               ],
               "periodo": "18"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "27"
-              ],
-              "periodo": "19"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "16"
-              ],
-              "periodo": "20"
             },
             {
               "direccion": [
@@ -1453,6 +1117,24 @@
               "velocidad": [
                 "27"
               ],
+              "periodo": "19"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "31"
+              ],
+              "periodo": "20"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "22"
+              ],
               "periodo": "21"
             },
             {
@@ -1460,7 +1142,7 @@
                 "O"
               ],
               "velocidad": [
-                "24"
+                "10"
               ],
               "periodo": "22"
             },
@@ -1469,34 +1151,34 @@
                 "O"
               ],
               "velocidad": [
-                "14"
+                "10"
               ],
               "periodo": "23"
             }
           ],
           "rachaMax": [
             {
-              "value": "28",
+              "value": "22",
               "periodo": "00"
             },
             {
-              "value": "23",
+              "value": "31",
               "periodo": "01"
             },
             {
-              "value": "22",
+              "value": "30",
               "periodo": "02"
             },
             {
-              "value": "22",
+              "value": "17",
               "periodo": "03"
             },
             {
-              "value": "15",
+              "value": "13",
               "periodo": "04"
             },
             {
-              "value": "14",
+              "value": "13",
               "periodo": "05"
             },
             {
@@ -1504,27 +1186,27 @@
               "periodo": "06"
             },
             {
-              "value": "11",
+              "value": "14",
               "periodo": "07"
             },
             {
-              "value": "8",
+              "value": "13",
               "periodo": "08"
             },
             {
-              "value": "13",
+              "value": "15",
               "periodo": "09"
             },
             {
-              "value": "23",
+              "value": "24",
               "periodo": "10"
             },
             {
-              "value": "46",
+              "value": "42",
               "periodo": "11"
             },
             {
-              "value": "50",
+              "value": "49",
               "periodo": "12"
             },
             {
@@ -1536,15 +1218,15 @@
               "periodo": "14"
             },
             {
-              "value": "51",
+              "value": "54",
               "periodo": "15"
             },
             {
-              "value": "51",
+              "value": "54",
               "periodo": "16"
             },
             {
-              "value": "51",
+              "value": "50",
               "periodo": "17"
             },
             {
@@ -1552,23 +1234,23 @@
               "periodo": "18"
             },
             {
-              "value": "43",
+              "value": "48",
               "periodo": "19"
             },
             {
-              "value": "42",
+              "value": "49",
               "periodo": "20"
             },
             {
-              "value": "42",
+              "value": "33",
               "periodo": "21"
             },
             {
-              "value": "38",
+              "value": "15",
               "periodo": "22"
             },
             {
-              "value": "29",
+              "value": "21",
               "periodo": "23"
             }
           ],
@@ -1578,12 +1260,12 @@
                 "NO"
               ],
               "velocidad": [
-                "13"
+                "14"
               ],
               "periodo": "00"
             },
             {
-              "value": "28",
+              "value": "22",
               "periodo": "00"
             },
             {
@@ -1591,64 +1273,64 @@
                 "NO"
               ],
               "velocidad": [
-                "15"
-              ],
-              "periodo": "01"
-            },
-            {
-              "value": "23",
-              "periodo": "01"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "12"
-              ],
-              "periodo": "02"
-            },
-            {
-              "value": "22",
-              "periodo": "02"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
                 "14"
               ],
-              "periodo": "03"
+              "periodo": "01"
             },
             {
-              "value": "22",
-              "periodo": "03"
+              "value": "31",
+              "periodo": "01"
             },
             {
               "direccion": [
-                "S"
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
+              "periodo": "02"
+            },
+            {
+              "value": "30",
+              "periodo": "02"
+            },
+            {
+              "direccion": [
+                "O"
               ],
               "velocidad": [
                 "11"
               ],
-              "periodo": "04"
+              "periodo": "03"
             },
             {
-              "value": "15",
-              "periodo": "04"
+              "value": "17",
+              "periodo": "03"
             },
             {
               "direccion": [
                 "S"
               ],
               "velocidad": [
-                "9"
+                "5"
+              ],
+              "periodo": "04"
+            },
+            {
+              "value": "13",
+              "periodo": "04"
+            },
+            {
+              "direccion": [
+                "SO"
+              ],
+              "velocidad": [
+                "8"
               ],
               "periodo": "05"
             },
             {
-              "value": "14",
+              "value": "13",
               "periodo": "05"
             },
             {
@@ -1669,51 +1351,51 @@
                 "SO"
               ],
               "velocidad": [
-                "9"
+                "10"
               ],
               "periodo": "07"
             },
             {
-              "value": "11",
+              "value": "14",
               "periodo": "07"
-            },
-            {
-              "direccion": [
-                "S"
-              ],
-              "velocidad": [
-                "6"
-              ],
-              "periodo": "08"
-            },
-            {
-              "value": "8",
-              "periodo": "08"
             },
             {
               "direccion": [
                 "SO"
               ],
               "velocidad": [
-                "5"
+                "9"
               ],
-              "periodo": "09"
+              "periodo": "08"
             },
             {
               "value": "13",
-              "periodo": "09"
+              "periodo": "08"
             },
             {
               "direccion": [
                 "SO"
               ],
               "velocidad": [
-                "9"
+                "8"
+              ],
+              "periodo": "09"
+            },
+            {
+              "value": "15",
+              "periodo": "09"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "10"
               ],
               "periodo": "10"
             },
             {
-              "value": "23",
+              "value": "24",
               "periodo": "10"
             },
             {
@@ -1721,12 +1403,12 @@
                 "O"
               ],
               "velocidad": [
-                "14"
+                "15"
               ],
               "periodo": "11"
             },
             {
-              "value": "46",
+              "value": "42",
               "periodo": "11"
             },
             {
@@ -1734,12 +1416,12 @@
                 "O"
               ],
               "velocidad": [
-                "28"
+                "26"
               ],
               "periodo": "12"
             },
             {
-              "value": "50",
+              "value": "49",
               "periodo": "12"
             },
             {
@@ -1760,7 +1442,7 @@
                 "NO"
               ],
               "velocidad": [
-                "31"
+                "30"
               ],
               "periodo": "14"
             },
@@ -1770,49 +1452,49 @@
             },
             {
               "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "31"
-              ],
-              "periodo": "15"
-            },
-            {
-              "value": "51",
-              "periodo": "15"
-            },
-            {
-              "direccion": [
-                "NO"
-              ],
-              "velocidad": [
-                "30"
-              ],
-              "periodo": "16"
-            },
-            {
-              "value": "51",
-              "periodo": "16"
-            },
-            {
-              "direccion": [
                 "NO"
               ],
               "velocidad": [
                 "33"
               ],
-              "periodo": "17"
+              "periodo": "15"
             },
             {
-              "value": "51",
-              "periodo": "17"
+              "value": "54",
+              "periodo": "15"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "34"
+              ],
+              "periodo": "16"
+            },
+            {
+              "value": "54",
+              "periodo": "16"
             },
             {
               "direccion": [
                 "O"
               ],
               "velocidad": [
-                "30"
+                "32"
+              ],
+              "periodo": "17"
+            },
+            {
+              "value": "50",
+              "periodo": "17"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "29"
               ],
               "periodo": "18"
             },
@@ -1822,7 +1504,7 @@
             },
             {
               "direccion": [
-                "O"
+                "NO"
               ],
               "velocidad": [
                 "27"
@@ -1830,33 +1512,33 @@
               "periodo": "19"
             },
             {
-              "value": "43",
+              "value": "48",
               "periodo": "19"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "16"
-              ],
-              "periodo": "20"
-            },
-            {
-              "value": "42",
-              "periodo": "20"
             },
             {
               "direccion": [
                 "NO"
               ],
               "velocidad": [
-                "27"
+                "31"
+              ],
+              "periodo": "20"
+            },
+            {
+              "value": "49",
+              "periodo": "20"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "22"
               ],
               "periodo": "21"
             },
             {
-              "value": "42",
+              "value": "33",
               "periodo": "21"
             },
             {
@@ -1864,12 +1546,12 @@
                 "O"
               ],
               "velocidad": [
-                "24"
+                "10"
               ],
               "periodo": "22"
             },
             {
-              "value": "38",
+              "value": "15",
               "periodo": "22"
             },
             {
@@ -1877,12 +1559,12 @@
                 "O"
               ],
               "velocidad": [
-                "14"
+                "10"
               ],
               "periodo": "23"
             },
             {
-              "value": "29",
+              "value": "21",
               "periodo": "23"
             }
           ],
@@ -1913,9 +1595,9 @@
               "descripcion": "Despejado"
             },
             {
-              "value": "12n",
+              "value": "11n",
               "periodo": "04",
-              "descripcion": "Poco nuboso"
+              "descripcion": "Despejado"
             },
             {
               "value": "17n",
@@ -1943,18 +1625,48 @@
               "descripcion": "Nubes altas"
             },
             {
-              "value": "15",
+              "value": "17",
               "periodo": "10",
-              "descripcion": "Muy nuboso"
+              "descripcion": "Nubes altas"
             },
             {
-              "value": "16",
+              "value": "17",
               "periodo": "11",
-              "descripcion": "Cubierto"
+              "descripcion": "Nubes altas"
             },
             {
               "value": "16",
               "periodo": "12",
+              "descripcion": "Cubierto"
+            },
+            {
+              "value": "16",
+              "periodo": "13",
+              "descripcion": "Cubierto"
+            },
+            {
+              "value": "16",
+              "periodo": "14",
+              "descripcion": "Cubierto"
+            },
+            {
+              "value": "16",
+              "periodo": "15",
+              "descripcion": "Cubierto"
+            },
+            {
+              "value": "16",
+              "periodo": "16",
+              "descripcion": "Cubierto"
+            },
+            {
+              "value": "16",
+              "periodo": "17",
+              "descripcion": "Cubierto"
+            },
+            {
+              "value": "16n",
+              "periodo": "18",
               "descripcion": "Cubierto"
             }
           ],
@@ -2010,6 +1722,30 @@
             {
               "value": "0",
               "periodo": "12"
+            },
+            {
+              "value": "0",
+              "periodo": "13"
+            },
+            {
+              "value": "0",
+              "periodo": "14"
+            },
+            {
+              "value": "0",
+              "periodo": "15"
+            },
+            {
+              "value": "0",
+              "periodo": "16"
+            },
+            {
+              "value": "0",
+              "periodo": "17"
+            },
+            {
+              "value": "0",
+              "periodo": "18"
             }
           ],
           "probPrecipitacion": [
@@ -2020,6 +1756,10 @@
             {
               "value": "0",
               "periodo": "0713"
+            },
+            {
+              "value": "35",
+              "periodo": "1319"
             }
           ],
           "probTormenta": [
@@ -2030,6 +1770,10 @@
             {
               "value": "0",
               "periodo": "0713"
+            },
+            {
+              "value": "0",
+              "periodo": "1319"
             }
           ],
           "nieve": [
@@ -2084,6 +1828,30 @@
             {
               "value": "0",
               "periodo": "12"
+            },
+            {
+              "value": "0",
+              "periodo": "13"
+            },
+            {
+              "value": "0",
+              "periodo": "14"
+            },
+            {
+              "value": "0",
+              "periodo": "15"
+            },
+            {
+              "value": "0",
+              "periodo": "16"
+            },
+            {
+              "value": "0",
+              "periodo": "17"
+            },
+            {
+              "value": "0",
+              "periodo": "18"
             }
           ],
           "probNieve": [
@@ -2094,6 +1862,10 @@
             {
               "value": "0",
               "periodo": "0713"
+            },
+            {
+              "value": "0",
+              "periodo": "1319"
             }
           ],
           "temperatura": [
@@ -2148,6 +1920,30 @@
             {
               "value": "14",
               "periodo": "12"
+            },
+            {
+              "value": "15",
+              "periodo": "13"
+            },
+            {
+              "value": "15",
+              "periodo": "14"
+            },
+            {
+              "value": "15",
+              "periodo": "15"
+            },
+            {
+              "value": "15",
+              "periodo": "16"
+            },
+            {
+              "value": "14",
+              "periodo": "17"
+            },
+            {
+              "value": "14",
+              "periodo": "18"
             }
           ],
           "sensTermica": [
@@ -2202,27 +1998,51 @@
             {
               "value": "14",
               "periodo": "12"
+            },
+            {
+              "value": "15",
+              "periodo": "13"
+            },
+            {
+              "value": "15",
+              "periodo": "14"
+            },
+            {
+              "value": "15",
+              "periodo": "15"
+            },
+            {
+              "value": "15",
+              "periodo": "16"
+            },
+            {
+              "value": "14",
+              "periodo": "17"
+            },
+            {
+              "value": "14",
+              "periodo": "18"
             }
           ],
           "humedadRelativa": [
             {
-              "value": "52",
+              "value": "54",
               "periodo": "00"
             },
             {
-              "value": "52",
+              "value": "54",
               "periodo": "01"
             },
             {
-              "value": "50",
+              "value": "53",
               "periodo": "02"
             },
             {
-              "value": "49",
+              "value": "52",
               "periodo": "03"
             },
             {
-              "value": "50",
+              "value": "51",
               "periodo": "04"
             },
             {
@@ -2230,32 +2050,56 @@
               "periodo": "05"
             },
             {
-              "value": "52",
+              "value": "53",
               "periodo": "06"
             },
             {
-              "value": "54",
+              "value": "55",
               "periodo": "07"
             },
             {
-              "value": "52",
+              "value": "53",
               "periodo": "08"
             },
             {
-              "value": "50",
+              "value": "52",
               "periodo": "09"
             },
             {
-              "value": "50",
+              "value": "51",
               "periodo": "10"
             },
             {
-              "value": "46",
+              "value": "47",
               "periodo": "11"
             },
             {
               "value": "43",
               "periodo": "12"
+            },
+            {
+              "value": "40",
+              "periodo": "13"
+            },
+            {
+              "value": "39",
+              "periodo": "14"
+            },
+            {
+              "value": "39",
+              "periodo": "15"
+            },
+            {
+              "value": "40",
+              "periodo": "16"
+            },
+            {
+              "value": "42",
+              "periodo": "17"
+            },
+            {
+              "value": "44",
+              "periodo": "18"
             }
           ],
           "viento": [
@@ -2264,90 +2108,27 @@
                 "O"
               ],
               "velocidad": [
-                "18"
+                "13"
               ],
               "periodo": "00"
             },
             {
               "direccion": [
-                "NO"
+                "O"
               ],
               "velocidad": [
-                "23"
+                "22"
               ],
               "periodo": "01"
             },
             {
               "direccion": [
-                "NO"
+                "O"
               ],
               "velocidad": [
-                "29"
+                "12"
               ],
               "periodo": "02"
-            },
-            {
-              "direccion": [
-                "NO"
-              ],
-              "velocidad": [
-                "22"
-              ],
-              "periodo": "03"
-            },
-            {
-              "direccion": [
-                "NO"
-              ],
-              "velocidad": [
-                "11"
-              ],
-              "periodo": "04"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "5"
-              ],
-              "periodo": "05"
-            },
-            {
-              "direccion": [
-                "S"
-              ],
-              "velocidad": [
-                "10"
-              ],
-              "periodo": "06"
-            },
-            {
-              "direccion": [
-                "S"
-              ],
-              "velocidad": [
-                "6"
-              ],
-              "periodo": "07"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "5"
-              ],
-              "periodo": "08"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "9"
-              ],
-              "periodo": "09"
             },
             {
               "direccion": [
@@ -2356,6 +2137,69 @@
               "velocidad": [
                 "8"
               ],
+              "periodo": "03"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "7"
+              ],
+              "periodo": "04"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "13"
+              ],
+              "periodo": "05"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "9"
+              ],
+              "periodo": "06"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "8"
+              ],
+              "periodo": "07"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
+              "periodo": "08"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
+              "periodo": "09"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
               "periodo": "10"
             },
             {
@@ -2363,7 +2207,7 @@
                 "NO"
               ],
               "velocidad": [
-                "10"
+                "26"
               ],
               "periodo": "11"
             },
@@ -2372,63 +2216,141 @@
                 "NO"
               ],
               "velocidad": [
-                "11"
+                "22"
               ],
               "periodo": "12"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "17"
+              ],
+              "periodo": "13"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "17"
+              ],
+              "periodo": "14"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "17"
+              ],
+              "periodo": "15"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "22"
+              ],
+              "periodo": "16"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "18"
+              ],
+              "periodo": "17"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "8"
+              ],
+              "periodo": "18"
             }
           ],
           "rachaMax": [
             {
-              "value": "37",
+              "value": "35",
               "periodo": "00"
             },
             {
-              "value": "46",
+              "value": "35",
               "periodo": "01"
             },
             {
-              "value": "47",
+              "value": "18",
               "periodo": "02"
             },
             {
-              "value": "36",
+              "value": "11",
               "periodo": "03"
             },
             {
-              "value": "18",
+              "value": "21",
               "periodo": "04"
             },
             {
-              "value": "16",
+              "value": "22",
               "periodo": "05"
             },
             {
-              "value": "17",
+              "value": "14",
               "periodo": "06"
             },
             {
-              "value": "10",
+              "value": "31",
               "periodo": "07"
             },
             {
-              "value": "14",
+              "value": "34",
               "periodo": "08"
             },
             {
-              "value": "14",
+              "value": "32",
               "periodo": "09"
             },
             {
-              "value": "17",
+              "value": "42",
               "periodo": "10"
             },
             {
-              "value": "19",
+              "value": "43",
               "periodo": "11"
             },
             {
-              "value": "19",
+              "value": "34",
               "periodo": "12"
+            },
+            {
+              "value": "27",
+              "periodo": "13"
+            },
+            {
+              "value": "28",
+              "periodo": "14"
+            },
+            {
+              "value": "35",
+              "periodo": "15"
+            },
+            {
+              "value": "35",
+              "periodo": "16"
+            },
+            {
+              "value": "29",
+              "periodo": "17"
+            },
+            {
+              "value": "15",
+              "periodo": "18"
             }
           ],
           "vientoAndRachaMax": [
@@ -2437,130 +2359,39 @@
                 "O"
               ],
               "velocidad": [
-                "18"
+                "13"
               ],
               "periodo": "00"
             },
             {
-              "value": "37",
+              "value": "35",
               "periodo": "00"
             },
             {
               "direccion": [
-                "NO"
-              ],
-              "velocidad": [
-                "23"
-              ],
-              "periodo": "01"
-            },
-            {
-              "value": "46",
-              "periodo": "01"
-            },
-            {
-              "direccion": [
-                "NO"
-              ],
-              "velocidad": [
-                "29"
-              ],
-              "periodo": "02"
-            },
-            {
-              "value": "47",
-              "periodo": "02"
-            },
-            {
-              "direccion": [
-                "NO"
+                "O"
               ],
               "velocidad": [
                 "22"
               ],
-              "periodo": "03"
+              "periodo": "01"
             },
             {
-              "value": "36",
-              "periodo": "03"
+              "value": "35",
+              "periodo": "01"
             },
             {
               "direccion": [
-                "NO"
+                "O"
               ],
               "velocidad": [
-                "11"
+                "12"
               ],
-              "periodo": "04"
+              "periodo": "02"
             },
             {
               "value": "18",
-              "periodo": "04"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "5"
-              ],
-              "periodo": "05"
-            },
-            {
-              "value": "16",
-              "periodo": "05"
-            },
-            {
-              "direccion": [
-                "S"
-              ],
-              "velocidad": [
-                "10"
-              ],
-              "periodo": "06"
-            },
-            {
-              "value": "17",
-              "periodo": "06"
-            },
-            {
-              "direccion": [
-                "S"
-              ],
-              "velocidad": [
-                "6"
-              ],
-              "periodo": "07"
-            },
-            {
-              "value": "10",
-              "periodo": "07"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "5"
-              ],
-              "periodo": "08"
-            },
-            {
-              "value": "14",
-              "periodo": "08"
-            },
-            {
-              "direccion": [
-                "O"
-              ],
-              "velocidad": [
-                "9"
-              ],
-              "periodo": "09"
-            },
-            {
-              "value": "14",
-              "periodo": "09"
+              "periodo": "02"
             },
             {
               "direccion": [
@@ -2569,10 +2400,101 @@
               "velocidad": [
                 "8"
               ],
+              "periodo": "03"
+            },
+            {
+              "value": "11",
+              "periodo": "03"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "7"
+              ],
+              "periodo": "04"
+            },
+            {
+              "value": "21",
+              "periodo": "04"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "13"
+              ],
+              "periodo": "05"
+            },
+            {
+              "value": "22",
+              "periodo": "05"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "9"
+              ],
+              "periodo": "06"
+            },
+            {
+              "value": "14",
+              "periodo": "06"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "8"
+              ],
+              "periodo": "07"
+            },
+            {
+              "value": "31",
+              "periodo": "07"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
+              "periodo": "08"
+            },
+            {
+              "value": "34",
+              "periodo": "08"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
+              "periodo": "09"
+            },
+            {
+              "value": "32",
+              "periodo": "09"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "20"
+              ],
               "periodo": "10"
             },
             {
-              "value": "17",
+              "value": "42",
               "periodo": "10"
             },
             {
@@ -2580,12 +2502,12 @@
                 "NO"
               ],
               "velocidad": [
-                "10"
+                "26"
               ],
               "periodo": "11"
             },
             {
-              "value": "19",
+              "value": "43",
               "periodo": "11"
             },
             {
@@ -2593,13 +2515,91 @@
                 "NO"
               ],
               "velocidad": [
-                "11"
+                "22"
               ],
               "periodo": "12"
             },
             {
-              "value": "19",
+              "value": "34",
               "periodo": "12"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "17"
+              ],
+              "periodo": "13"
+            },
+            {
+              "value": "27",
+              "periodo": "13"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "17"
+              ],
+              "periodo": "14"
+            },
+            {
+              "value": "28",
+              "periodo": "14"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "17"
+              ],
+              "periodo": "15"
+            },
+            {
+              "value": "35",
+              "periodo": "15"
+            },
+            {
+              "direccion": [
+                "NO"
+              ],
+              "velocidad": [
+                "22"
+              ],
+              "periodo": "16"
+            },
+            {
+              "value": "35",
+              "periodo": "16"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "18"
+              ],
+              "periodo": "17"
+            },
+            {
+              "value": "29",
+              "periodo": "17"
+            },
+            {
+              "direccion": [
+                "O"
+              ],
+              "velocidad": [
+                "8"
+              ],
+              "periodo": "18"
+            },
+            {
+              "value": "15",
+              "periodo": "18"
             }
           ],
           "fecha": "2026-12-21T00:00:00",
@@ -2610,6 +2610,6 @@
     },
     "id": "30030",
     "version": "1.0",
-    "ficheroCreado": "2026-12-19T20:30:45.812Z"
+    "ficheroCreado": "2026-12-19T23:31:07.189Z"
   }
 ]
