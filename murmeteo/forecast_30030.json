@@ -8,7 +8,7 @@
       "copyright": "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.",
       "notaLegal": "https://www.aemet.es/es/nota_legal"
     },
-    "elaborado": "2026-12-31T21:03:09",
+    "elaborado": "2027-01-01T06:25:10",
     "nombre": "Murcia",
     "provincia": "Murcia",
     "prediccion": {
@@ -2610,6 +2610,6 @@
     },
     "id": "30030",
     "version": "1.0",
-    "ficheroCreado": "2027-01-01T00:12:04.903Z"
+    "ficheroCreado": "2027-01-01T07:16:39.800Z"
   }
 ]
