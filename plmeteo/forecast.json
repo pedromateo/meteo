@@ -8,7 +8,7 @@
       "copyright": "© AEMET. Autorizado el uso de la información y su reproducción citando a AEMET como autora de la misma.",
       "notaLegal": "https://www.aemet.es/es/nota_legal"
     },
-    "elaborado": "2027-01-02T08:53:08",
+    "elaborado": "2027-01-02T15:43:09",
     "nombre": "Puerto Lumbreras",
     "provincia": "Murcia",
     "prediccion": {
@@ -2610,6 +2610,6 @@
     },
     "id": "30033",
     "version": "1.0",
-    "ficheroCreado": "2027-01-02T09:36:03.590Z"
+    "ficheroCreado": "2027-01-02T16:36:08.671Z"
   }
 ]
